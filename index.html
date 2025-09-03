@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click here to see...</title>
+  <style>
+    body {
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #message {
+      display: none;
+      text-align: center;
+      background: white;
+      border: 2px solid #ff6f61;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      animation: pop 0.6s ease-in-out;
+    }
+    #reveal {
+      cursor: pointer;
+      color: #fff;
+      background: #ff6f61;
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-size: 20px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+    #reveal:hover {
+      background: #ff3b2e;
+      transform: scale(1.05);
+    }
+    @keyframes pop {
+      from { transform: scale(0.5); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div id="reveal">👉 Click here to see 👈</div>
+    <div id="message">
+      <h2>✨ Hello Vanshika ✨</h2>
+      <p>Kal jo meri wajah se hua usse tujhe bahut takleef hui…</p>
+      <p><strong>Sorry 😔💔</strong></p>
+      <p>Ab tu mujhse <em>NRJ mat reh</em> yrr 🙏</p>
+      <p>Tu toh ab kuch bol bhi nahi rahi hai mujhse 🥺</p>
+      <p>Plzz… Sorry 🫂❤️</p>
+    </div>
+  </div>
+  <script>
+    document.getElementById('reveal').addEventListener('click', function() {
+      document.getElementById('message').style.display = 'block';
+      this.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
